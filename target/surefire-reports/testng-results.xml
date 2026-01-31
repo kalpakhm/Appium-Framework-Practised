@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-12-29T13:50:03 IST" name="Suite" finished-at="2025-12-29T13:51:01 IST" duration-ms="57229">
+    <groups>
+      <group name="end2end">
+        <method signature="ecommerce_tc_03.Fillform()[pri:0, instance:org.Kalpak.ecommerce_tc_03@63376bed]" name="Fillform" class="org.Kalpak.ecommerce_tc_03"/>
+        <method signature="ecommerce_tc_04.Fillform(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.Kalpak.ecommerce_tc_04@d737b89]" name="Fillform" class="org.Kalpak.ecommerce_tc_04"/>
+      </group> <!-- end2end -->
+    </groups>
+    <test started-at="2025-12-29T13:50:03 IST" name="Ecommerce end to end  cart validtn" finished-at="2025-12-29T13:50:35 IST" duration-ms="31519">
+      <class name="org.Kalpak.ecommerce_tc_03">
+        <test-method is-config="true" signature="AppiumTest()[pri:0, instance:org.Kalpak.ecommerce_tc_03@63376bed]" started-at="2025-12-29T13:50:03 IST" name="AppiumTest" finished-at="2025-12-29T13:50:09 IST" duration-ms="6138" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AppiumTest -->
+        <test-method signature="Fillform()[pri:0, instance:org.Kalpak.ecommerce_tc_03@63376bed]" started-at="2025-12-29T13:50:09 IST" name="Fillform" finished-at="2025-12-29T13:50:34 IST" duration-ms="24998" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Fillform -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:org.Kalpak.ecommerce_tc_03@63376bed]" started-at="2025-12-29T13:50:34 IST" name="teardown" finished-at="2025-12-29T13:50:35 IST" duration-ms="363" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- org.Kalpak.ecommerce_tc_03 -->
+    </test> <!-- Ecommerce end to end  cart validtn -->
+    <test started-at="2025-12-29T13:50:35 IST" name="Ecommerce end to end" finished-at="2025-12-29T13:51:01 IST" duration-ms="25386">
+      <class name="org.Kalpak.ecommerce_tc_04">
+        <test-method is-config="true" signature="AppiumTest()[pri:0, instance:org.Kalpak.ecommerce_tc_04@d737b89]" started-at="2025-12-29T13:50:35 IST" name="AppiumTest" finished-at="2025-12-29T13:50:40 IST" duration-ms="4963" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AppiumTest -->
+        <test-method signature="Fillform(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.Kalpak.ecommerce_tc_04@d737b89]" started-at="2025-12-29T13:50:40 IST" name="Fillform" data-provider="getData" finished-at="2025-12-29T13:51:00 IST" duration-ms="19917" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[kalpak H M]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[Male]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Bhutan]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- Fillform -->
+        <test-method is-config="true" signature="teardown()[pri:0, instance:org.Kalpak.ecommerce_tc_04@d737b89]" started-at="2025-12-29T13:51:00 IST" name="teardown" finished-at="2025-12-29T13:51:01 IST" duration-ms="498" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- teardown -->
+      </class> <!-- org.Kalpak.ecommerce_tc_04 -->
+    </test> <!-- Ecommerce end to end -->
+    <test started-at="2025-12-29T13:51:01 IST" name="Error Validation Test" finished-at="2025-12-29T13:51:01 IST" duration-ms="1">
+    </test> <!-- Error Validation Test -->
+    <test started-at="2025-12-29T13:51:01 IST" name="IOS Test" finished-at="2025-12-29T13:51:01 IST" duration-ms="0">
+    </test> <!-- IOS Test -->
+  </suite> <!-- Suite -->
+</testng-results>
